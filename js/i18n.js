@@ -25,9 +25,8 @@ window.I18N = (() => {
     // hero
     [`NASIL ANALİZ EDER`, `HOW IT ANALYSES`], [`ÖRNEK KAYIT`, `RECORDED SAMPLE`],
     [`mevcut kameralar`, `existing cameras`], [`duygu tanıma yok`, `no emotion recognition`], [`işleme ve kayıt tesiste`, `processed and stored on-site`],
-    [`Kameralarınızı<br>akıllı bir denetim<br>sistemine dönüştürün.`, `Turn your cameras<br>into an intelligent<br>monitoring system.`],
-    [`n0eyes, mevcut kamera altyapısına ve sunucularınıza müdahale etmeden; ayrı bir bilgisayar üzerinden canlı görüntüleri izler, anlamlandırır ve yöneticiye raporlanabilir içgörü üretir. Fabrika, depo ve sevkiyat alanları için.`,
-     `n0eyes watches your live feeds from a separate computer — without touching your camera infrastructure or servers — understands what it sees and turns it into reportable insight for management. Built for factories, warehouses and shipping areas.`],
+    [`Kameralarınızı<br>izleme işini<br>kutuya bırakın.`, `Leave the watching<br>of your cameras<br>to the box.`],
+    [`n0eyes, kayıt cihazınızın (NVR) yanına konan bir kutudur. Kameralarınızı kendi ekran kartıyla izler, önemli bir şey olduğunda sizi telefonunuzdan uyarır ve kanıt klibini gösterir. Siz ekran başında beklemezsiniz. Önce fabrika ve depolar için.`, `n0eyes is a box placed next to your video recorder (NVR). It watches your cameras with its own graphics card, alerts you on your phone when something important happens and shows you the evidence clip. You don't sit in front of a screen. Built first for factories and warehouses.`],
     [`Nasıl analiz ettiğini izle`, `See how it analyses`],
     // problem
     [`BUGÜNKÜ SORUN`, `THE PROBLEM TODAY`],
@@ -41,7 +40,7 @@ window.I18N = (() => {
     [`Yönetici sahadaki akışı tek ekranda ve ölçülebilir şekilde göremez; kameralar arasında kaybolur.`, `Managers can't see the flow on one screen in measurable terms; they get lost between cameras.`],
     // nasıl
     // canlı
-    [`Bir güvenlik görevlisi gibi <span class="g">ekrandaki görüntüyü</span> okur.`, `Reads <span class="g">what's on screen</span> like a security guard would.`],
+    [`Siz ekran başında <span class="g">beklemezsiniz.</span>`, `You don't <span class="g">sit in front of a screen.</span>`],
     [`Aşağıdaki görüntü gerçek bir depodan — mal kabul rampası, sabah mesaisi. Kişi kutuları, bölge çizgileri ve olaylar sistemin kendi çıktısıdır.`, `The footage below is from a real warehouse — receiving dock, morning shift. Person boxes, zone lines and events are the system's own output.`],
     [`CAM 2 · MAL KABUL`, `CAM 2 · RECEIVING`],
     [`KİŞİ`, `PEOPLE`], [`HAREKETSİZ`, `IDLE`], [`RAMPA`, `DOCK`], [`DOLU`, `BUSY`], [`ARAÇ`, `VEHICLE`],
@@ -49,7 +48,6 @@ window.I18N = (() => {
     [`Duygu tanıma yok`, `No emotion recognition`], [`İşleme tesiste`, `Processed on-site`],
     [`60 sn`, `60 s`],
     [`kutu her kamerayı dakikada bir yoklar · kamera arızası bildirilir`, `the box checks every camera once a minute · camera faults are reported`],
-    [`ayırt edilen sınıf · insan, araç, forklift`, `classes told apart · people, vehicles, forklifts`],
     // fabrika (#79; metinler Morte önerisi, Haqd onayına)
     [`Fabrika`, `Factory`],
     [`Gerçek fabrika. Gerçek tespitler. <span class="g">Görüntü yok.</span>`, `A real factory. Real detections. <span class="g">No footage.</span>`],
@@ -58,15 +56,13 @@ window.I18N = (() => {
     [`Bu gösterimdeki tespit sayısı`, `Detections in this demo`],
     // yetenekler
     [`ANA YETENEKLER`, `CORE CAPABILITIES`],
-    [`İnsanı değil, <span class="g">akışı ve olayı</span> takip ediyoruz.`, `We track <span class="g">flow and events,</span> not individuals.`],
-    [`Fabrika, depo ve sevkiyat alanlarında sistem; insan hareketi, alan kullanımı ve olağan dışı olayları yöneticinin anlayacağı sade raporlara çevirir.`,
-     `In factories, warehouses and shipping areas the system turns movement, space usage and unusual events into plain reports a manager can act on.`],
-    [`Mesai dışı uyarısı`, `After-hours alerts`], [`Yalnız sizin verdiğiniz saatlerde. Her kişi ayrı satırdır: giriş saati, çıkış saati, ne kadar kaldığı.`, `Only during the hours you set. Each person is a separate line: time in, time out, how long they stayed.`],
-    [`Bekleme ve akış`, `Idle time and flow`], [`Gün içi yoğunluk, duruş, bekleme süreleri ve alan bazlı çalışma ritmini hat/bölge bazında raporlar.`, `Reports daily density, stoppages, waiting times and work rhythm per line/zone.`],
-    [`Tehlike ve anomali`, `Hazards and anomalies`], [`Yasak bölgeye giriş, mesai dışı hareket — kanıt karesiyle.`, `Restricted-zone entry, after-hours movement — with an evidence frame.`],
-    [`Alan ve varlık takibi`, `Space and asset tracking`], [`Giriş-çıkışlar, rampa/kapı doluluğu, depo ve üretim hattı çevresindeki akış görünür olur.`, `Entries and exits, dock/door occupancy and flow around the warehouse and production line become visible.`],
-    [`Canlı uyarı mantığı`, `Live alert logic`], [`Yöneticinin hızlı aksiyon alması için uyarı üretir; olayları tarih, saat ve kamera bazında kaydeder.`, `Raises alerts so managers can act fast; logs events by date, time and camera.`],
-    [`Yönetici raporu`, `Management reports`], [`Teknik görüntü verisini sabah brifine, trend panellerine ve günlük raporlara dönüştürür.`, `Turns technical video data into a morning brief, trend panels and daily reports.`],
+    [`Size ne zaman <span class="g">haber verir.</span>`, `When it <span class="g">alerts you.</span>`],
+    [`Mesai dışı uyarısı`, `After-hours alerts`], [`Mesai dışı biri içerideyse — yalnız sizin verdiğiniz saatlerde. Her kişi ayrı satırdır: giriş saati, çıkış saati, ne kadar kaldığı.`, `Someone inside after hours — only during the hours you set. Each person is a separate line: time in, time out, how long they stayed.`],
+    [`Yasak alana giriş`, `Restricted-zone entry`], [`Çatı, kimyasal depo gibi her an yasak bölgeler ya da saatli bölgeler.`, `Areas that are always off-limits, such as a roof or a chemical store, or zones with set hours.`],
+    [`Kamera ve kayıt cihazı`, `Cameras and recorder`], [`Kamera çevrildi, önü kapandı, kayıt cihazı kesildi, kutuya ulaşılamıyor. Kutu her kamerayı dakikada bir yoklar.`, `A camera turned or covered, the recorder cut off, the box unreachable. The box checks every camera once a minute.`],
+    [`Telefonunuzda`, `On your phone`], [`Kişi olaylarında kanıt karesi ve kısa klip, boş alan ve arıza uyarılarında o anın karesi; dokunun, o kameranın canlı görüntüsüne geçin. Görüntü uçtan uca şifreli taşınır; aracı sunucu içeriği göremez.`, `Person events come with an evidence frame and a short clip, empty-area and fault alerts with a frame of that moment; tap to switch to that camera's live view. Video is carried end-to-end encrypted; the relay server cannot see the content.`],
+    [`Asistan'a sorun`, `Ask the Assistant`], [`“Vardiya bitmeden çıkışta kaç kişi toplandı?” gibi soruları Türkçe sorarsınız; kutu kendi kayıtlarından cevaplar.`, `You ask questions like “How many people gathered at the exit before the shift ended?”; the box answers from its own records.`],
+    [`Kurulumda sizinle açılanlar`, `Switched on with you at installation`], [`Önce gölgede, sahanızda ölçülünce telefona: üretim alanında N dakikadır çalışma yok uyarısı, forklift–yaya yakınlaşması, çizgi geçiş sayacı, kalabalık eşiği, yangın/duman ipucu.`, `Shadow first, then to your phone once measured on your site: no work in a production area for N minutes, forklift–pedestrian proximity, line-crossing counter, crowding threshold, fire/smoke cue.`],
     // tesis
     [`TESİSİN HER YERİNDE`, `ACROSS THE WHOLE FACILITY`],
     [`Bütün kameralar. <span class="g">Tek bir göz.</span>`, `Every camera. <span class="g">One eye.</span>`],
@@ -85,13 +81,13 @@ window.I18N = (() => {
     [`Keşif`, `Discovery`], [`Kamera noktaları, izlenecek alanlar ve raporlama ihtiyacı netleştirilir.`, `Camera positions, areas to watch and reporting needs are defined.`],
     [`Kurulum`, `Installation`], [`USB'yi takın: kutu kendini kurar, kayıt anahtarıyla kendini bağlar. Telefonunuz 6 haneli kodla eşleşir; telefona VPN kurmanız gerekmez. Kayıt cihazları uygulamadan bağlanır.`, `Plug in the USB stick: the box installs itself and registers itself with its key. Your phone pairs with a 6-digit code; no VPN on the phone. Recorders are connected from the app.`],
     [`Sessiz başlangıç`, `Quiet start`], [`İsterseniz kutu ilk hafta sessiz başlar: kurallar işler, alarmlar kaydedilir ama size gönderilmez. Kamera arızası ve kayıt cihazı kesintisi bu haftada da hemen bildirilir.`, `If you wish, the box starts quietly for the first week: rules run and alarms are recorded but not sent to you. Camera faults and recorder outages are still reported right away.`],
-    [`Raporlama`, `Reporting`], [`Günlük/haftalık yönetici çıktıları ve canlı uyarılar sade panelde sunulur.`, `Daily/weekly management outputs and live alerts in a simple dashboard.`],
+    [`Bakım`, `Maintenance`], [`Güncellemeler gece kendiliğinden gelir; kutu sağlık kontrolünden geçemezse eski sürüme kendisi döner.`, `Updates arrive by themselves at night; if the box fails its health check it rolls back to the previous version on its own.`],
     [`Güvenlik`, `Safety`], [`Olağan dışı olaylar ve riskli hareketler daha erken fark edilir.`, `Unusual events and risky movement are noticed earlier.`],
     [`Verimlilik`, `Efficiency`], [`Bekleme, duruş ve alan yoğunluğu görünür hale gelir.`, `Idle time, stoppages and area density become visible.`],
     [`Şeffaflık`, `Transparency`], [`Yönetici, kameralar arasında kaybolmadan sade özetler görür.`, `Managers see plain summaries without getting lost between cameras.`],
     // cta
     [`Mevcut kameralarını bozma.<br><span class="g">Yeni bir görüntü zekâsı katmanı ekle.</span>`, `Don't rip out your cameras.<br><span class="g">Add a layer of visual intelligence.</span>`],
-    [`İnsanları, alanları ve olayları daha güvenli, daha akıllı ve daha parlak bir operasyon için anlamlandır. Pilot için 15 dakikalık bir keşif görüşmesi yeterli.`, `Make sense of people, places and events for a safer, smarter, brighter operation. A 15-minute discovery call is enough to start a pilot.`],
+    [`Kameralarınız zaten var; n0eyes onları sizin yerinize izler, önemli olduğunda haber verir, kanıtı gösterir. Pilot için 15 dakikalık bir keşif görüşmesi yeterli.`, `Your cameras are already there; n0eyes watches them for you, tells you when it matters and shows you the evidence. A 15-minute discovery call is enough to start a pilot.`],
     [`Ad Soyad<input type="text" name="ad" required autocomplete="name">`, `Full name<input type="text" name="ad" required autocomplete="name">`],
     [`Firma<input type="text" name="firma" required autocomplete="organization">`, `Company<input type="text" name="firma" required autocomplete="organization">`],
     [`E-posta<input type="email" name="eposta" required autocomplete="email">`, `E-mail<input type="email" name="eposta" required autocomplete="email">`],
@@ -113,17 +109,8 @@ window.I18N = (() => {
   const js = {
     tr: {
       captions: ['Kamera zaten orada.', 'n0eyes onu görmeye başlar.', 'Fabrika. Depo. Sevkiyat.', 'Rampa. Avlu. Üretim.', 'Tek kutu. Bütün kameralar.'],
-      etiket: ['İNSAN', 'ARAÇ', 'MOTOR', 'GEMİ'],
       fabrika: { rozet: 'KAYITTAN · GÖRÜNTÜSÜZ', sentetik: 'SENTETİK ÖRNEK VERİ · YAYIN İÇİN DEĞİL', kisi: 'KİŞİ', arac: 'ARAÇ' },
       events: [['Rampa dolu', "Kasa kamyon rampada · 09:19'dan beri"], ['Boşaltma sürüyor', 'Kumaş topu → kafes araba döngüsü'], ['Bekleme', '4/5 kişi hareketsiz · 20 sn'], ['Akış normale döndü', '3/4 kişi aktif'], ['İş güvenliği notu', 'Kasa üstünde kişi · yüksekte çalışma'], ['Sayım', '28 adam-dk · %46 hareketsiz (pencere)']],
-      recoLabels: ['KONTEYNER GEMİSİ', 'TEKNE', 'KAMYON', 'FORKLİFT', 'AMBULANS', 'OTOMOBİL', 'MOTOSİKLET', 'İNSAN', 'DOKTOR', 'GÜVENLİK GÖREVLİSİ', 'KAFE PERSONELİ', 'TEKERLEKLİ SANDALYE', 'BEBEK ARABASI', 'KÖPEK'],
-      recoGroups: [
-        [0.00, 'DENİZ TAŞITLARI', 'Konteyner gemisi mi, tekne mi? Biri limanın iş yükü, diğeri bir ziyaret. Aynı silüet, bambaşka operasyon.'],
-        [0.216, 'AĞIR ARAÇ', 'Kamyon rampaya yanaşır ve sayaç başlar; insan araç yolundaysa bu bir iş güvenliği olayıdır.'],
-        [0.36, 'ACİL VE TRAFİK', 'Ambulans bir olaydır, otomobil bir ziyaret, motosiklet bir kurye. Sınıf değişince kural da değişir.'],
-        [0.577, 'İNSAN VE ROL', 'Herkes “insan” değildir: doktor, güvenlik görevlisi, kafe personeli. Üniforma rolü söyler, rol de neyin normal olduğunu.'],
-        [0.81, 'HASSAS NESNELER', 'Tekerlekli sandalye, bebek arabası, köpek — öncelik, erişim ve güvenlik kuralları bunlara göre şekillenir.'],
-      ],
       title: 'n0eyes — AI Vision System | Mevcut kameralarınızı yapay zekâ ile izleyin',
       desc: 'n0eyes, mevcut kamera altyapınıza dokunmadan canlı görüntüyü izler, anlamlandırır ve yöneticiye raporlanabilir içgörü üretir. Plug. Install. See More.',
       brief: `n0eyes · 22.08.2026
@@ -146,17 +133,8 @@ Toplam 5 olay.`,
     },
     en: {
       captions: ['The camera is already there.', 'n0eyes starts to see.', 'Factory. Warehouse. Shipping.', 'Dock. Yard. Production.', 'One box. Every camera.'],
-      etiket: ['PERSON', 'VEHICLE', 'MOTO', 'SHIP'],
       fabrika: { rozet: 'FROM RECORDED DATA · NO FOOTAGE', sentetik: 'SYNTHETIC SAMPLE DATA · NOT FOR RELEASE', kisi: 'PEOPLE', arac: 'VEHICLES' },
       events: [['Dock occupied', 'Box truck at the dock · since 09:19'], ['Unloading in progress', 'Fabric roll → cage trolley cycle'], ['Idle', '4/5 people idle · 20 s'], ['Flow back to normal', '3/4 people active'], ['Safety note', 'Person on truck bed · working at height'], ['Count', '28 man-min · 46% idle (window)']],
-      recoLabels: ['CARGO SHIP', 'YACHT', 'TRUCK', 'FORKLIFT', 'AMBULANCE', 'CAR', 'MOTORCYCLE', 'PERSON', 'DOCTOR', 'SECURITY GUARD', 'CAFÉ STAFF', 'WHEELCHAIR', 'STROLLER', 'DOG'],
-      recoGroups: [
-        [0.00, 'VESSELS', 'Cargo ship or yacht? One is the port’s workload, the other a visit. Same silhouette, a whole different operation.'],
-        [0.216, 'HEAVY VEHICLES', 'A truck docks and the clock starts; a person in a vehicle lane is a safety event.'],
-        [0.36, 'EMERGENCY & TRAFFIC', 'An ambulance is an incident, a car is a visit, a motorcycle is a courier. Change the class and the rule changes with it.'],
-        [0.577, 'PEOPLE & ROLES', 'Not everyone is just “a person”: doctor, security guard, café staff. The uniform tells the role — the role tells what’s normal.'],
-        [0.81, 'SENSITIVE OBJECTS', 'Wheelchair, stroller, dog — priority, access and safety rules are shaped around these.'],
-      ],
       title: 'n0eyes — AI Vision System | Watch your existing cameras with AI',
       desc: 'n0eyes watches live feeds without touching your camera infrastructure, understands what it sees and turns it into reportable insight for management. Plug. Install. See More.',
       brief: `n0eyes · 22.08.2026

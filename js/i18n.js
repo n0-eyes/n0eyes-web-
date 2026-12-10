@@ -90,7 +90,8 @@ window.I18N = (() => {
     [`Verimlilik`, `Efficiency`], [`Bekleme, duruş ve alan yoğunluğu görünür hale gelir.`, `Idle time, stoppages and area density become visible.`],
     [`Şeffaflık`, `Transparency`], [`Yönetici, kameralar arasında kaybolmadan sade özetler görür.`, `Managers see plain summaries without getting lost between cameras.`],
     [`Fiyat Bilgisi`, `Pricing`],
-    [`Hakkımızda`, `About Us`],      // alt bilgi — sayfanin kendisi fiyat.html
+    [`Hakkımızda`, `About Us`],
+    [`Güvenli Ödeme`, `Secure Payment`],   // alt bilgi — odeme logolari seridi      // alt bilgi — sayfanin kendisi fiyat.html
     // cta
     [`Mevcut kameralarını bozma.<br><span class="g">Yeni bir görüntü zekâsı katmanı ekle.</span>`, `Don't rip out your cameras.<br><span class="g">Add a layer of visual intelligence.</span>`],
     [`İnsanları, alanları ve olayları daha güvenli, daha akıllı ve daha parlak bir operasyon için anlamlandır. Pilot için 15 dakikalık bir keşif görüşmesi yeterli.`, `Make sense of people, places and events for a safer, smarter, brighter operation. A 15-minute discovery call is enough to start a pilot.`],

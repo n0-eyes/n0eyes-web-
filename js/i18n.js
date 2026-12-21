@@ -18,7 +18,7 @@ window.I18N = (() => {
     [`Tanıma`, `Recognition`], [`Bir kamera için hepsi hareket eden bir lekedir. n0eyes insanı araçtan, kamyonu otomobilden ve motosikletten ayırır.`, `To a plain camera they are all just moving shapes. n0eyes tells a person from a vehicle, and a truck from a car or a motorcycle.`],
     // nav
     [`Ürün`, `Product`], [`Nasıl Analiz Eder`, `How It Analyses`],
-    [`Yetenekler`, `Capabilities`], [`Tesis`, `Facility`], [`Pilot`, `Pilot`], [`Demo Talep Et`, `Request a Demo`],
+    [`Yetenekler`, `Capabilities`], [`Tesis`, `Facility`], [`Pilot`, `Pilot`], [`Demo Talep Et`, `Request a Demo`], [`AI Sizi Arasın`, `Let AI Call You`],
     [`Görüşme Planla`, `Book a Meeting`], [`Müşteri Girişi`, `Customer Login`],
     [`Sunumu E-postayla Al`, `Get the Presentation by E-mail`],
     [`Tanıtım sunumu ve broşür <strong>PDF</strong> olarak hemen e-postanıza gönderilir.`, `Our presentation and brochure are sent to your inbox right away as <strong>PDF</strong>s.`],
@@ -85,6 +85,9 @@ window.I18N = (() => {
     [`Güvenlik`, `Safety`], [`Olağan dışı olaylar ve riskli hareketler daha erken fark edilir.`, `Unusual events and risky movement are noticed earlier.`],
     [`Verimlilik`, `Efficiency`], [`Bekleme, duruş ve alan yoğunluğu görünür hale gelir.`, `Idle time, stoppages and area density become visible.`],
     [`Şeffaflık`, `Transparency`], [`Yönetici, kameralar arasında kaybolmadan sade özetler görür.`, `Managers see plain summaries without getting lost between cameras.`],
+    [`Fiyat Bilgisi`, `Pricing`],
+    [`Hakkımızda`, `About Us`],
+    [`Güvenli Ödeme`, `Secure Payment`],   // alt bilgi — odeme logolari seridi      // alt bilgi — sayfanin kendisi fiyat.html
     // cta
     [`Mevcut kameralarını bozma.<br><span class="g">Yeni bir görüntü zekâsı katmanı ekle.</span>`, `Don't rip out your cameras.<br><span class="g">Add a layer of visual intelligence.</span>`],
     [`Kameralarınız zaten var; n0eyes onları sizin yerinize izler, önemli olduğunda haber verir, kanıtı gösterir. Pilot için 15 dakikalık bir keşif görüşmesi yeterli.`, `Your cameras are already there; n0eyes watches them for you, tells you when it matters and shows you the evidence. A 15-minute discovery call is enough to start a pilot.`],

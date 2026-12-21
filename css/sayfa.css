@@ -15,6 +15,15 @@
 .doc table{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:14px}
 .doc th,.doc td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);color:var(--gray);vertical-align:top}
 .doc th{font-family:var(--font-h);font-size:11px;letter-spacing:.14em;color:var(--white)}
+/* kunye: baslik SATIRDA (sutunda degil) — .doc th'nin 11px versal bicimi burada yanlis durur */
+.doc .kunye th{width:34%;font-size:14px;font-weight:600;letter-spacing:0;color:var(--white);white-space:nowrap}
+.doc .kunye td{color:var(--gray)}
+.doc .kunye a{text-decoration:none}
+@media (max-width:640px){
+  .doc .kunye th,.doc .kunye td{display:block;width:auto;padding:0;border:0;white-space:normal}
+  .doc .kunye th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gray);margin-top:14px}
+  .doc .kunye td{color:var(--white);padding-bottom:12px;border-bottom:1px solid var(--line)}
+}
 .doc__note{border:1px solid rgba(0,232,122,.28);background:rgba(0,232,122,.06);border-radius:14px;padding:18px 20px;margin:28px 0}
 .doc__note p{margin:0;color:var(--gray)}
 .doc__note b{color:var(--green);font-family:var(--font-h);font-size:11px;letter-spacing:.2em;display:block;margin-bottom:8px}
@@ -31,5 +40,8 @@
 [data-dil]{display:none}
 [data-dil].is-on{display:block}
 @media (max-width:720px){ .doc{padding:100px var(--pad) 70px} .doc__top{margin-bottom:30px} }
-/* alt sayfalarda hamburger yok: mobilde style.css .nav__links'i tam ekran menuye cevirip gizliyor → EN dugmesi header'da gorunur kalsin */
-@media (max-width:720px){.nav__links{position:static;inset:auto;background:none;flex-direction:row;font-size:14px;gap:0;transform:none;visibility:visible;opacity:1;pointer-events:auto;transition:none}}
+/* Alt sayfalarda hamburger YOK: menu baglantisi da yok, yalniz EN/TR dugmesi var.
+   style.css 1180px'in altinda .nav__links'i tam ekran menuye cevirip gizliyor —
+   esigi 720px birakirsak 721-1180 arasi (tablet, kucuk dizustu) dugme kaybolur.
+   9 Ara 2026'da kvkk.html 1100px'te dogrulandi: dugme gorunmuyordu. */
+@media (max-width:1180px){.nav__links{position:static;inset:auto;background:none;flex-direction:row;font-size:14px;gap:0;transform:none;visibility:visible;opacity:1;pointer-events:auto;transition:none}}

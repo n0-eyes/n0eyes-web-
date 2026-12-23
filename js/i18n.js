@@ -58,7 +58,7 @@ window.I18N = (() => {
     [`Bu gösterimdeki tespit sayısı`, `Detections in this demo`],
     // yetenekler
     [`ANA YETENEKLER`, `CORE CAPABILITIES`],
-    [`İnsanı değil, <span class="g">akışı ve olayı</span> takip ediyoruz.`, `We track <span class="g">flow and events,</span> not individuals.`],
+    [`<span class="g">Akışı ve olayı</span> takip ediyoruz.`, `We track <span class="g">flow and events.</span>`],
     [`Fabrika, depo ve sevkiyat alanlarında sistem; insan hareketi, alan kullanımı ve olağan dışı olayları yöneticinin anlayacağı sade raporlara çevirir.`,
      `In factories, warehouses and shipping areas the system turns movement, space usage and unusual events into plain reports a manager can act on.`],
     [`Mesai dışı uyarısı`, `After-hours alerts`], [`Yalnız sizin verdiğiniz saatlerde. Her kişi ayrı satırdır: giriş saati, çıkış saati, ne kadar kaldığı.`, `Only during the hours you set. Each person is a separate line: time in, time out, how long they stayed.`],
@@ -106,7 +106,6 @@ window.I18N = (() => {
     [`Şirket`, `Company`], [`Tesis Haritası`, `Facility Map`], [`Pilot Plan`, `Pilot Plan`], [`İletişim`, `Contact`],
     [`Yasal`, `Legal`], [`Sık Sorulan Sorular`, `FAQ`], [`KVKK Aydınlatma Metni`, `Data Protection Notice`], [`Gizlilik Politikası`, `Privacy Policy`], [`Çerez Politikası`, `Cookie Policy`], [`Kullanım Koşulları`, `Terms of Use`],
     [`Mesafeli Satış Sözleşmesi`, `Distance Sales Agreement`], [`Teslimat ve Kurulum`, `Delivery and Installation`], [`İptal, İade ve Geri Ödeme`, `Cancellation, Returns and Refunds`], [`Destek · support@n0eyes.com`, `Support · support@n0eyes.com`],
-    [`YÜZ TANIMA YOK`, `NO FACE RECOGNITION`],
     [`Mevcut kameralarınızı yapay zekâ ile izleyen bağımsız görüntü analiz katmanı.`, `AI-powered video analytics for your existing cameras.`],
     [`© 2026 n<span class="n0">0</span>eyes. Tüm hakları saklıdır.`, `© 2026 n<span class="n0">0</span>eyes. All rights reserved.`],
   ];

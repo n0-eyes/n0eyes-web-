@@ -139,7 +139,7 @@ eklenecekse KVKK ve Kullanım Koşulları sayfalarına yazılmalı.
 ## Kaldırılanlar (2026-09-25)
 - "Nasıl Çalışır" bölümü → yerine **Tanıma** (VD-3); kurulum hattı da kaldırıldı.
 - Ana sayfadaki **Gizlilik & KVKK** bölümü (sabah brifi kartıyla birlikte) — bilgi fazla detaylıydı; özü footer
-  rozetlerinde (KVKK · GDPR · Yüz tanıma yok) ve yasal sayfalarda duruyor.
+  rozetlerinde (KVKK · GDPR) ve yasal sayfalarda duruyor.
 - Footer'daki açık adres satırı.
 
 ## Kimlik

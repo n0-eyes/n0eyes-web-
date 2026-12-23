@@ -18,8 +18,8 @@
           gorusme: 'Book a meeting →', yeni: 'Send to another address',
           hata: 'Could not send — please try again or write to info@n0eyes.com.',
           sinir: 'We sent it to this address a moment ago. Please check your inbox and spam folder.',
-          eksik: 'Please fill in your name, company and e-mail and tick the consent box.',
-          epostaHata: 'Please check the e-mail address — we can’t reach it.' },
+          eksik: 'Please fill in your name, company and email and check the consent box.',
+          epostaHata: 'Please check the email address — we can’t reach it.' },
   };
   const dil = () => (document.documentElement.lang === 'en' ? 'en' : 'tr');
   const t = (k) => T[dil()][k];
